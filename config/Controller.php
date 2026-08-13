@@ -16,7 +16,7 @@ class Controller
 
     // $this->db_username = 'root';
     // $this->db_password = '';
-    // $this->db_name = 'maxamusinvest';
+    // $this->db_name = 'revolutinvests';
 
     $this->db_username = 'cannannf_main';
     $this->db_password = 'Primestar1$';

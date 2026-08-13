@@ -88,3 +88,5 @@
     </div>
   </div>
 </footer>
+
+<?php include 'language-translator.php'; ?>
